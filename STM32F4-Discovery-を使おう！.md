@@ -5,3 +5,13 @@ ARMで機能てんこ盛りだけど安価なボードが秋月で買えた。�
 # ハードウェア
 秋月で購入。
 [秋月のSTM32F4Discovery](http://akizukidenshi.com/catalog/g/gM-05313/)
+
+# ソフトウェア
+
+## 開発環境
+
+## 周辺機器のサンプルコード
+1. GPIO
+1. タイマ
+1. ADC
+1. DAC
