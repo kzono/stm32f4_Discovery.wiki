@@ -15,8 +15,8 @@ ARMで機能てんこ盛りだけど安価なボードが秋月で買えた。�
 らしい。以前はMentorGraphics提供の[Sourcery CodeBench Lite Edition](http://www.mentorg.co.jp/embedded-software/sourcery-tools/sourcery-codebench/editions/lite-edition/)だったのだが、ユーザ登録が必要なこともあるが、
 [ねむいさんによると使い勝手や性能もlaunchpad 製のほうがよいらしい。](http://nemuisan.blog.bai.ne.jp/?cid=7429)有益な情報に感謝。
 
-### CoIDE
-
+### [CooCox CoIDE](http://www.coocox.org/CooCox_CoIDE.htm)  
+最近知った ARM専用の IDE.さすがに専用品だけあって、使いやすい! STMicro やNXT、Atmel 等のいろんなベンダー製のマイコンに対応しており、スタートアップルーチンやリンカスクリプトがついて来る。とても楽。
 ## 周辺機器のサンプルコード
 1. GPIO
 1. タイマ
