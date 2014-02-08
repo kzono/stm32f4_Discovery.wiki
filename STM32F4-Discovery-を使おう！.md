@@ -17,11 +17,4 @@ ARMで機能てんこ盛りだけど安価なボードが秋月で買えた。�
 
 ### [CooCox CoIDE](http://www.coocox.org/CooCox_CoIDE.htm)  
 最近知った ARM専用の IDE.さすがに専用品だけあって、使いやすい! STMicro やNXT、Atmel 等のいろんなベンダー製のマイコンに対応しており、スタートアップルーチンやリンカスクリプトがついて来る。とても楽。
-## 周辺機器のサンプルコード
-1. GPIO
-1. タイマ
-1. ADC
-1. DAC
-1. UART
-1. SPI
-1. I2C
+## [周辺機器のサンプルコード](https://github.com/kzono/stm32f4_Discovery/wiki/%E5%91%A8%E8%BE%BA%E6%A9%9F%E5%99%A8%E3%81%AE%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%89)
