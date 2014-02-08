@@ -9,7 +9,11 @@ ARMで機能てんこ盛りだけど安価なボードが秋月で買えた。�
 # ソフトウェア
 
 ## 開発環境
-### Sourcery + Eclipse
+### Launchpad + Eclipse
+今時（2014年2月）のお勧めな ARM用GCC は
+[Launchpad提供のGNU Tools for ARM Embedded Processors ](https://launchpad.net/gcc-arm-embedded)
+らしい。以前はMentorGraphics提供の[Sourcery CodeBench Lite Edition](http://www.mentorg.co.jp/embedded-software/sourcery-tools/sourcery-codebench/editions/lite-edition/)だったのだが、ユーザ登録が必要なこともあるが、
+[ねむいさんによると使い勝手や性能もlaunchpad 製のほうがよいらしい。](http://nemuisan.blog.bai.ne.jp/?cid=7429)有益な情報に感謝。
 
 ### CoIDE
 
