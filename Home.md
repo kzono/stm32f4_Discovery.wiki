@@ -18,7 +18,7 @@ STM32F4 Discovery はオーディオ関連のデバイスが充実している�
 * [AN3997: Audio playback and recording using the STM32F4DISCOVERY](http://www.st.com/content/ccc/resource/technical/document/application_note/c7/2f/66/a5/cd/4c/4d/2a/DM00040802.pdf/files/DM00040802.pdf/jcr:content/translations/en.DM00040802.pdf)
 
 また、音楽データを保持するための USBメモリの使い方については、次のアプリケーション・ノートが参考になる。
-*　　[AN3990: Upgrading STM32F4DISCOVERY board firmware using a USB key](http://www.st.com/content/ccc/resource/technical/document/application_note/a3/a8/2d/d7/05/88/4f/ed/DM00039672.pdf/files/DM00039672.pdf/jcr:content/translations/en.DM00039672.pdf)
+* [AN3990: Upgrading STM32F4DISCOVERY board firmware using a USB key](http://www.st.com/content/ccc/resource/technical/document/application_note/a3/a8/2d/d7/05/88/4f/ed/DM00039672.pdf/files/DM00039672.pdf/jcr:content/translations/en.DM00039672.pdf)
 
 サンプルコードを探す。
 
