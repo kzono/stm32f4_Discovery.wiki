@@ -11,6 +11,11 @@ STM32F4 Discovery はオーディオ関連のデバイスが充実している�
 2. WiFi(IEEE802.11)
 用途としては近距離のイメージなので、 bluetooth でよいのだが、ESP8266のおかげで WiFi のほうが安価かつ容易に通信できる。長距離且つ高速に通信可能になるため、デメリットとしては電力消費が大きいぐらいか。
 
+# 参考情報
+## アプリケーション・ノート
+本家 ST micro Electronics のアプリケーションノートに、基板上の MEMS マイクロフォンとI2Sインターフェースを持つDACの使い方が書かれていた。
+[AN3998: PDM audio software decoding on STM32 microcontrollers](http://www.st.com/content/ccc/resource/technical/document/application_note/ca/18/be/bb/f8/53/47/a5/DM00040808.pdf/files/DM00040808.pdf/jcr:content/translations/en.DM00040808.pdf)
+
 サンプルコードを探す。
 
 Discovery にUSBメモリをさすときに必要なアダプタ。
