@@ -8,3 +8,6 @@ STM32F4 Discovery はオーディオ関連のデバイスが充実している�
 また、F4なので浮動小数点演算器がついていたはず。音声データの圧縮や展開等で活躍するかも。
 
 サンプルコードを探す。
+
+Discovery にUSBメモリをさすときに必要なアダプタ。
+[iBUFFALO USB(microB to A)変換アダプター ブラック BSMPC11C01BK](http://amzn.asia/3DV03Nf)
