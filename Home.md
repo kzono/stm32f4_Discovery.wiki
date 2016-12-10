@@ -10,4 +10,17 @@ STM32F4 Discovery はオーディオ関連のデバイスが充実している�
 サンプルコードを探す。
 
 Discovery にUSBメモリをさすときに必要なアダプタ。
+
 [iBUFFALO USB(microB to A)変換アダプター ブラック BSMPC11C01BK](http://amzn.asia/3DV03Nf)
+
+# ハードウェア構成
+ * 音声データファイル
+ * DAC
+ * アンプ（増幅回路）
+ * スピーカー
+# 音声データフォーマット
+* PCM raw 
+* wav ファイル
+
+
+　
