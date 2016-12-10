@@ -2,3 +2,9 @@
 
 * 本家　[STMicroelectronics](http://www.st.com/web/en/catalog/mmc/FM141/SC1169/SS1577/LN11)
 * 分家  [ST Japan](http://www.st-japan.co.jp/web/jp/catalog/mmc/FM141/SC1169/SS1577/LN11)
+
+# 無線スピーカーを作ろう！
+STM32F4 Discovery はオーディオ関連のデバイスが充実している。DACやデジタルアンプICが乗っている。
+また、F4なので浮動小数点演算器がついていたはず。音声データの圧縮や展開等で活躍するかも。
+
+サンプルコードを探す。
